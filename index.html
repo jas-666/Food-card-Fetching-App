@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <body class="bg-pink-100">
+    <main class="max-w-4xl mx-auto p-6">
+        <h1 class="text-3xl font-semibold text-center mb-6">Get Food List Based on Country</h1>
+    
+        <div class="input-wrapper">
+            <input type="text"
+            class="input outline-2 outline-pink-400 rounded-xl "
+            placeholder="British"
+            id="countryinput"/>
+            <button class="btn bg-pink-600 px-6 py-4 rounded-xl text-white" id="searchBtn">Search</button>
+        </div>
+
+        <div id="loading"
+        class="text-pink-700 mt-4 hidden">Loading...</div>
+
+        <!-- no result message -->
+         <div id="noResults"
+              class="text-red-600 mt-4 hidden">No meals found.</div>
+
+              <!-- card container -->
+               <div class="container mt-6"
+               id="cardsContainer"></div>
+     </main>
+     <script src="main.js"></script>
+</body>
+</html>
